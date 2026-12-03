@@ -69,7 +69,7 @@ curl -i -b cookies.txt -X DELETE http://localhost:8080/api/students/5
 - 403 means the user is logged in but lacks the role.
 - 422 means the JSON is valid and the data is wrong, such as a NIM with letters.
 
-## Left out on purpose
+## This version skips these parts to stay easy to read:
 
 The first `school-app.zip` has the hardened version. This one skips these parts to stay easy to read:
 
