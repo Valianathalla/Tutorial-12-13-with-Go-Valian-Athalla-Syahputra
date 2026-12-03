@@ -2,7 +2,7 @@
 
 A small student management app in Go. You log in as admin or staff, manage students, and call the same data through a JSON API.
 
-This version keeps the code short and plain. It follows Session 12 (Relational CRUD and User Management) and adds a basic JSON API from Session 13 by Agus Budi Raharjo.
+This version keeps the code short and plain. It follows Session 12 (Relational CRUD and User Management) and adds a basic JSON API from Session 13
 
 ## What it does
 
