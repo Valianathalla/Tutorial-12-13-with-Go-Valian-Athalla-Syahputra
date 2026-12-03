@@ -1,0 +1,18 @@
+# Go
+*.exe
+*.test
+*.out
+school-app
+/bin/
+
+# Local files
+cookies.txt
+staff.txt
+big.json
+.env
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
