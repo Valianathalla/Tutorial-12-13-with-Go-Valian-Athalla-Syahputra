@@ -1,4 +1,4 @@
-# school-app (simple version)
+# school-app 
 
 A small student management app in Go. You log in as admin or staff, manage students, and call the same data through a JSON API.
 
@@ -69,17 +69,3 @@ curl -i -b cookies.txt -X DELETE http://localhost:8080/api/students/5
 - 403 means the user is logged in but lacks the role.
 - 422 means the JSON is valid and the data is wrong, such as a NIM with letters.
 
-## This version skips these parts to stay easy to read:
-
-The first `school-app.zip` has the hardened version. This one skips these parts to stay easy to read:
-
-- CSRF tokens
-- A login rate limit
-- Session timeout
-- Security headers and request size limits
-
-Do not put this version on a public server. Sessions live in memory, so a restart logs everyone out. Change the `admin123` password before you share the repo.
-
-## Change the database settings
-
-The connection string sits in `main.go`, in the `sql.Open` line. It assumes user `root`, no password, port 3306. Edit that line if your MySQL differs.
